@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unidad Académica | Inicio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Favicon en SVG para evitar el error 404 en consola -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b3d91'/><text x='50%25' y='55%25' font-size='50' fill='white' font-family='sans-serif' font-weight='bold' text-anchor='middle' dominant-baseline='middle'>UA</text></svg>">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#inicio" class="logo">
+                <span class="logo-badge">FRN</span>
+                <span class="logo-text">Unidad Académica</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">&#9776;</button>
+            <nav class="nav-links" id="navLinks">
+                <a href="#inicio">Inicio</a>
+                <a href="#carreras">Carreras</a>
+                <a href="#novedades">Novedades</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section id="inicio" class="hero">
+            <div class="container">
+                <h1>Formación Académica, Ciencia y Tecnología</h1>
+                <p>Portal oficial de información institucional, oferta académica, calendarios y novedades para estudiantes, docentes y graduados.</p>
+                <a href="#carreras" class="btn">Ver Oferta Académica</a>
+            </div>
+        </section>
+
+        <!-- Carreras -->
+        <section id="carreras" class="section">
+            <div class="container">
+                <h2 class="section-title">Oferta Académica</h2>
+                <div class="grid">
+                    <article class="card">
+                        <h3>Ingeniería Civil</h3>
+                        <p>Formación integral en diseño, cálculo, construcción y mantenimiento de obras de infraestructura.</p>
+                        <a href="#contacto" class="card-link">Más información &rarr;</a>
+                    </article>
+                    <article class="card">
+                        <h3>Ingeniería Forestal</h3>
+                        <p>Gestión sostenible de recursos forestales, ecosistemas y producción derivada.</p>
+                        <a href="#contacto" class="card-link">Más información &rarr;</a>
+                    </article>
+                    <article class="card">
+                        <h3>Ingeniería Zootecnista</h3>
+                        <p>Desarrollo y optimización de sistemas de producción animal con enfoque sustentable.</p>
+                        <a href="#contacto" class="card-link">Más información &rarr;</a>
+                    </article>
+                    <article class="card">
+                        <h3>Agronegocios</h3>
+                        <p>Planificación, administración y comercialización estratégica del sector agroindustrial.</p>
+                        <a href="#contacto" class="card-link">Más información &rarr;</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Novedades -->
+        <section id="novedades" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Novedades y Avisos</h2>
+                <div class="news-list">
+                    <article class="news-item">
+                        <span class="news-date">2026</span>
+                        <div>
+                            <h3>Inscripciones y Mesas de Examen</h3>
+                            <p>Consultá el calendario académico actualizado y los requisitos de inscripción en ventanilla de alumnado.</p>
+                        </div>
+                    </article>
+                    <article class="news-item">
+                        <span class="news-date">2026</span>
+                        <div>
+                            <h3>Proyectos de Investigación y Extensión</h3>
+                            <p>Se encuentra abierta la convocatoria para estudiantes interesados en sumarse a los laboratorios y cátedras.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto" class="section">
+            <div class="container contact-box">
+                <h2 class="section-title">Contacto</h2>
+                <p><strong>Dirección:</strong> Av. Gobernador Gutnisky 3200, Formosa, Argentina.</p>
+                <p><strong>Horario de atención:</strong> Lunes a viernes, de 8:00 a 13:00 y de 15:00 a 20:00 hs.</p>
+                <p><strong>Correo electrónico:</strong> <a href="mailto:contacto@unidadacademica.edu.ar">contacto@unidadacademica.edu.ar</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Unidad Académica. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
